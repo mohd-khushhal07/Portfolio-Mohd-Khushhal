@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <button id="themeToggle"
+            style="position: fixed; top: 20px; right: 20px; background: none; border: 2px solid #00bcd4; padding: 8px 12px; border-radius: 8px; color: #00bcd4; cursor: pointer;">Toggle
+            Theme</button>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="intro">
+        <div class="profile-pic">
+            <img src="assets/khushhal's pic.jpeg" alt="Profile Picture">
+        </div>
+        <h1>Turning Ideas into Interactive Experiences. <span>Passionate Developer</span></h1>
+        <p>Future full-stack developer in the making.</p>
+        <div class="buttons">
+            <button>Get in Touch</button>
+            <button>Download CV</button>
+        </div>
+    </section>
+
+    <section id="experience-icons" class="experience-icons">
+        <h3>Experience With</h3>
+        <div class="icons">
+            <img src="assets/html.png" alt="HTML5">
+            <img src="assets/css.png" alt="CSS3">
+            <img src="assets/js.png" alt="JavaScript">
+            <img src="assets/react.png" alt="React">
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>Projects</h2>
+        <div class="project-card">
+            <img src="assets/projects/html.jpg" alt="HTML Tutorial">
+            <h3>Power of HTML</h3>
+            <p>HTML </p>
+        </div>
+        <div class="project-card">
+            <img src="assets/projects/css.png" alt="CSS Magic">
+            <h3>Unlock CSS Magic</h3>
+            <p>CSS </p>
+        </div>
+    </section>
+
+    <section id="experience" class="experience">
+        <h2>Experience</h2>
+        <div class="experience-container">
+            <div class="experience-item">
+                <h3>Freelance Web Developer</h3>
+                <p class="date">Jan 2025 – Present</p>
+                <p class="description">Built responsive websites using HTML, CSS, and JavaScript for small businesses
+                    and personal clients. Focused on clean UI and mobile-friendly design.</p>
+            </div>
+            <div class="experience-item">
+                <h3>Portfolio Website Project</h3>
+                <p class="date">Dec 2024</p>
+                <p class="description">Designed and developed a personal portfolio website to showcase skills, projects,
+                    and contact information using HTML, CSS, and JavaScript.</p>
+            </div>
+            <div class="experience-item">
+                <h3>Learning Full-Stack Development</h3>
+                <p class="date">Ongoing</p>
+                <p class="description">Currently learning full-stack web development including frontend (HTML, CSS, JS)
+                    and backend basics, aiming to build real-world applications.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <footer id="contact">
+        <h2>Get in Touch</h2>
+        <p>If you’d like to chat about a project or just say hello, feel free to drop a message!</p>
+
+        <div class="contact-container">
+            <!-- Contact Form -->
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" rows="5" placeholder="Type your message here" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+
+            <!-- Contact Information -->
+            <div class="contact-info">
+                <h3>Let's Connect</h3>
+                <p>Follow me on social media or drop me an email!</p>
+                <div class="social-links">
+                    <a href="https://linkedin.com/in/mohd-khushhal-" class="social-link">
+                        <img src="assets/linkedin.png" alt="LinkedIn">
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/mohd-khushhal07" class="social-link">
+                        <img src="assets/github.png" alt="GitHub">
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://twitter.com/23_khushhal06" class="social-link">
+                        <img src="assets/twitter.png" alt="Twitter">
+                        <span>Twitter</span>
+                    </a>
+                </div>
+                <p>Email:<a href="https://mail.google.com/mail/?view=cm&fs=1&to=mohd-khushhal07@gmail.com"
+                        target="_blank"> Mohd-Khushhal</a>
+
+                </p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
